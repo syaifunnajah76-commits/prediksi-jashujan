@@ -1,0 +1,20 @@
+# Next.js / Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment & Editor
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+Thumbs.db
